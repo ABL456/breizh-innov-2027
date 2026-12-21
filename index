@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concours Breizh Innov’2027</title>
+<style>
+:root{color-scheme:light dark;--fond:#eef3f8;--texte:#14263d;--accent:#1d4ed8;--sur:#fff;--trait:#b8c7da}
+@media(prefers-color-scheme:dark){:root{--fond:#101c2e;--texte:#e8eef7;--accent:#8fb4ff;--sur:#101c2e;--trait:#35496a}}
+body{margin:0 auto;max-width:28rem;padding:2rem 1.25rem;background:var(--fond);color:var(--texte);font:1.05rem/1.5 system-ui,sans-serif}
+h1{text-align:center;font-size:2rem;line-height:1.15;margin:0 0 1.5rem}
+.btn{display:block;box-sizing:border-box;width:100%;margin:0 0 .75rem;padding:1rem;border:2px solid var(--accent);border-radius:.5rem;background:var(--accent);color:var(--sur);font:600 1.1rem system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.retour{background:none;color:var(--accent)}
+ul{list-style:none;padding:0}
+li{display:flex;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--trait)}
+time{min-width:3.5rem;font-weight:700;color:var(--accent)}
+#vote p{text-align:center}
+.logo{display:block;margin:0 auto 1.5rem;width:6rem;height:auto;border-radius:1rem}
+@media(min-width:700px){body{max-width:34rem;min-height:100vh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}}
+.concours{margin:-.5rem 0 1.5rem;padding-bottom:1rem;border-bottom:3px solid #9bc832;text-align:center;font-size:1.25rem;font-weight:700;color:var(--accent)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+
+<img class="logo" src="data:image/webp;base64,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" alt="Enedis">
+<p class="concours">Concours Breizh Innov’2027</p>
+
+<section id="accueil">
+  <h1>Bienvenue</h1>
+  <a class="btn" href="#planning">Planning de la journée</a>
+  <a class="btn" href="#vote">Voter</a>
+</section>
+
+<section id="planning" hidden>
+  <h1>Planning de la journée</h1>
+  <!-- MODIFIE LE PLANNING ICI : une ligne <li> par créneau -->
+  <ul>
+    <li><time>09:00</time><span>Accueil</span></li>
+    <li><time>10:00</time><span>Première activité</span></li>
+    <li><time>12:00</time><span>Déjeuner</span></li>
+    <li><time>14:00</time><span>Deuxième activité</span></li>
+    <li><time>17:00</time><span>Clôture</span></li>
+  </ul>
+  <a class="btn retour" href="#accueil">Retour</a>
+</section>
+
+<section id="vote" hidden>
+  <h1>Vote</h1>
+  <p>Le vote se fait sur Google Forms.</p>
+  <!-- COLLE TON LIEN FORMS à la place de l'adresse ci-dessous -->
+  <a class="btn" href="https://forms.gle/REMPLACE-MOI" target="_blank" rel="noopener">Ouvrir le formulaire</a>
+  <a class="btn retour" href="#accueil">Retour</a>
+</section>
+
+<script>
+// Affiche la section correspondant à l'adresse (#planning, #vote)
+function afficher(){
+  const id = ['planning','vote'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'accueil';
+  document.querySelectorAll('section').forEach(s => s.hidden = s.id !== id);
+  scrollTo(0,0);
+}
+addEventListener('hashchange', afficher);
+afficher();
+</script>
+</body>
+</html>
